@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: panel-backend
+    env: node
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      - key: PANEL_KEY
+        value: certz12474
